@@ -25,7 +25,7 @@ Organisational GitHub account - many projects tied to HackDay
 
 ## Discuss methods for sharing workflows (people ones or programming ones)
 
-<not discussed>
+*not discussed*
 
 ## Update on the Hydra project
 
@@ -67,10 +67,10 @@ https://datatracker.ietf.org/wg/cellar/charter/
 * Erwin: AV Insider issue on Open Source in AV Preservation coming up.
 
 ## Things AMIA members could be building collaboratively, and how to do that
-<see above for discussion>
+*see above for discussion*
 
 ## Workflows for sharing
-<not discussed> 
+*not discussed*
 
 ## Panels for next year
 * Open source stream was good
