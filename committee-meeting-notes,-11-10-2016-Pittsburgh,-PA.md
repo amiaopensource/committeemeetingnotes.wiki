@@ -1,12 +1,8 @@
-**Collaborative Notes - AMIA 2016**
-
-AMIA 2016 Open Source Committee
+**Collaborative Notes - AMIA 2016 Open Source Committee**
 
 Thursday, November 10, 2016 from noon to 1 pm Eastern in Carnegie III – Conference Level
-
-Chairs: Jack Brighton, Kara Van Malssen, Dave Rice
-
-Present: Chris, Sarah, Ashley, Erwin, Travis, Libby, Andrew, Ryan, Henri, Savannah, Jonathan , Ethan, Catroina, Jack, Dave, Chris, Kara, Sarah
+**Chairs**: Jack Brighton, Kara Van Malssen, Dave Rice
+**Participants**: Chris, Sarah, Ashley, Erwin, Travis, Libby, Andrew, Ryan, Henri, Savannah, Jonathan , Ethan, Catroina, Jack, Dave, Chris, Kara, Sarah
 
 ---
 
