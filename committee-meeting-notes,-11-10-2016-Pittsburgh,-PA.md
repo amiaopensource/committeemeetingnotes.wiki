@@ -138,7 +138,7 @@ Every 2 years - nominations are up!
 Diversification welcome!
 Opportunity for new leadership!
 
-### WVTTK
+### AOB
 
 Jonathan: [Project on CollectiveAccess](http://collectiveaccesscommunity.org/)! Trying to make it better. Allows (very) small orgs to do things they’d otherwise be unable to do. Needs a real community - there’s a Google Group, a website: [http://collectiveaccesscommunity.org/](http://collectiveaccesscommunity.org/). 
 
