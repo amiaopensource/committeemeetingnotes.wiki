@@ -8,7 +8,7 @@ Chairs: Jack Brighton, Kara Van Malssen, Dave Rice
 
 Present: Chris, Sarah, Ashley, Erwin, Travis, Libby, Andrew, Ryan, Henri, Savannah, Jonathan , Ethan, Catroina, Jack, Dave, Chris, Kara, Sarah
 
-▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+---
 
 ## Communication Modernizaton
 
